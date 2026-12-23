@@ -129,7 +129,7 @@ Two consequences:
 1. **For this benchmark:** a single run is a sample, not a measurement. Any
    margin smaller than the run-to-run spread is not a win. Every column below
    is therefore measured five times and reported as a median with its observed
-   range.
+   range. Two results previously claimed as wins did not survive that.
 2. **For users:** pressing Generate twice at the same seed produces slightly
    different candidates and slightly different scores. This is documented in
    the README, because a user who noticed it would reasonably assume the seed
